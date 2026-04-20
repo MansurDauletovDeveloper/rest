@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybernetics & Computation - Advanced English</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="grid-overlay"></div>
+
+    <header>
+        <div class="container header-container">
+            <div class="header-text">
+                <h1 class="glitch" data-text="CYBERNETICS & COMPUTATION">CYBERNETICS & COMPUTATION</h1>
+                <p class="subtitle">Advanced Systems & Language Architectures | C1 Level</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#lexicon">01 // LEXICON</a></li>
+            <li><a href="#video">02 // AUDIO-VISUAL</a></li>
+            <li><a href="#reading">03 // READING</a></li>
+            <li><a href="#synthesis">04 // SYNTHESIS</a></li>
+            <li><a href="#final">05 // DIRECTIVE</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        
+        <!-- SECTION 1: Advanced Vocabulary & Sentences -->
+        <section id="lexicon" class="cyber-card">
+            <div class="corner top-left"></div>
+            <div class="corner top-right"></div>
+            <div class="corner bottom-left"></div>
+            <div class="corner bottom-right"></div>
+            
+            <h2><i class="fas fa-terminal"></i> 01 // ADVANCED LEXICON</h2>
+            <p>Assimilate the following high-level terminology. These constructs are imperative for understanding modern software architecture.</p>
+            
+            <div class="vocab-grid">
+                <div class="vocab-card"><h3>> SYNTAX</h3><p>Typographical rules governing programming structure.</p></div>
+                <div class="vocab-card"><h3>> COMPILE</h3><p>Transpile high-level source code into machine binary.</p></div>
+                <div class="vocab-card"><h3>> VARIABLE</h3><p>Allocated namespace in memory for data retention.</p></div>
+                <div class="vocab-card"><h3>> DEBUG</h3><p>Diagnostic process of resolving software anomalies.</p></div>
+                <div class="vocab-card"><h3>> ALGORITHM</h3><p>Deterministic sequence of instructions to solve a problem.</p></div>
+                <div class="vocab-card"><h3>> FRAMEWORK</h3><p>Pre-built structural infrastructure and libraries.</p></div>
+                <div class="vocab-card"><h3>> DATABASE</h3><p>Persistent, structured repository for data models.</p></div>
+                <div class="vocab-card"><h3>> API</h3><p>Protocol layer mediating interactions between software.</p></div>
+                <div class="vocab-card"><h3>> BACKEND</h3><p>Server-side architecture managing logic and security.</p></div>
+                <div class="vocab-card"><h3>> FRONTEND</h3><p>Client-oriented presentation and interactive tier.</p></div>
+            </div>
+
+            <div class="assignment-box">
+                <h3>[ TASK A: SENTENCE ISOLATION ]</h3>
+                <p>Input the exact lexicon terms (1-10) into the corresponding data streams:</p>
+                <div class="quiz-container" id="vocab-quiz">
+                    <p>1. Without the correct <input type="text" id="v_gap1" class="cyber-input">, the compiler refuses to run the script.</p>
+                    <p>2. A <input type="text" id="v_gap2" class="cyber-input"> stores the player's health points dynamically in memory.</p>
+                    <p>3. You must <input type="text" id="v_gap3" class="cyber-input"> the C++ code into machine language before execution.</p>
+                    <p>4. Engineers spend hours to <input type="text" id="v_gap4" class="cyber-input"> errors in the legacy codebase.</p>
+                    <p>5. The search <input type="text" id="v_gap5" class="cyber-input"> calculates the most relevant results in milliseconds.</p>
+                    <p>6. React is a popular JavaScript <input type="text" id="v_gap6" class="cyber-input"> for rapid UI development.</p>
+                    <p>7. User credentials are securely encrypted within the <input type="text" id="v_gap7" class="cyber-input">.</p>
+                    <p>8. A third-party <input type="text" id="v_gap8" class="cyber-input"> allows us to display live weather data on our application.</p>
+                    <p>9. The <input type="text" id="v_gap9" class="cyber-input"> developer handles the server configuration and logic.</p>
+                    <p>10. The <input type="text" id="v_gap10" class="cyber-input"> developer builds the buttons, animations, and visual layouts.</p>
+                    <button class="cyber-btn" onclick="checkVocabQuiz()">VERIFY LEXICON</button>
+                    <p id="vocab-quiz-result" class="result-feedback"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Video Analysis -->
+        <section id="video" class="cyber-card">
+            <h2><i class="fas fa-video"></i> 02 // AUDIO-VISUAL ANALYSIS</h2>
+            
+            <div class="video-container">
+                <div class="scanline"></div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/4gwYkEK0gOk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <div class="assignment-box">
+                <h3>[ TASK B: KNOWLEDGE EXTRACTION (1-10) ]</h3>
+                <div class="quiz-container" id="video-quiz">
+                    <div class="question-block">
+                        <p>1. What fundamentally differentiates high-level programming from machine languages?</p>
+                        <label><input type="radio" name="vid_q1" value="a"> High-level bypasses the CPU completely.</label><br>
+                        <label><input type="radio" name="vid_q1" value="b"> High-level provides a human-readable interface.</label><br>
+                        <label><input type="radio" name="vid_q1" value="c"> Machine languages are impossible to write.</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>2. What is the primary bottleneck of interpreted languages?</p>
+                        <label><input type="radio" name="vid_q2" value="a"> Real-time translation introduces latency.</label><br>
+                        <label><input type="radio" name="vid_q2" value="b"> Incapable of mathematical operations.</label><br>
+                        <label><input type="radio" name="vid_q2" value="c"> Cannot connect to internet domains.</label>
+                    </div>
+                    
+                    <div class="question-block">
+                        <p>3. Why is strict syntax adherence paramount?</p>
+                        <label><input type="radio" name="vid_q3" value="a"> Prevents unauthorized backend intrusions.</label><br>
+                        <label><input type="radio" name="vid_q3" value="b"> Compilers lack human intuition; minor errors cause failures.</label><br>
+                        <label><input type="radio" name="vid_q3" value="c"> Randomizes memory allocation automatically.</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>4. True or False: Machine code is the only language the CPU executes directly.</p>
+                        <label><input type="radio" name="vid_q4" value="true"> True</label>
+                        <label><input type="radio" name="vid_q4" value="false"> False</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>5. True or False: A simple syntax error can crash an entire application.</p>
+                        <label><input type="radio" name="vid_q5" value="true"> True</label>
+                        <label><input type="radio" name="vid_q5" value="false"> False</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>6. True or False: Programming languages have remained identical since the 1970s.</p>
+                        <label><input type="radio" name="vid_q6" value="true"> True</label>
+                        <label><input type="radio" name="vid_q6" value="false"> False</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>7. True or False: Learning multiple languages is discouraged in the IT industry.</p>
+                        <label><input type="radio" name="vid_q7" value="true"> True</label>
+                        <label><input type="radio" name="vid_q7" value="false"> False</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>8. What is typically used to convert high-level code into executable binaries?</p>
+                        <label><input type="radio" name="vid_q8" value="a"> A Compiler</label><br>
+                        <label><input type="radio" name="vid_q8" value="b"> A Hardware CPU</label><br>
+                        <label><input type="radio" name="vid_q8" value="c"> A Graphic Card</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>9. True or False: Binary consists exclusively of hexadecimal characters (A-F).</p>
+                        <label><input type="radio" name="vid_q9" value="true"> True</label>
+                        <label><input type="radio" name="vid_q9" value="false"> False</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>10. True or False: Modern applications often use multiple programming languages.</p>
+                        <label><input type="radio" name="vid_q10" value="true"> True</label>
+                        <label><input type="radio" name="vid_q10" value="false"> False</label>
+                    </div>
+
+                    <button class="cyber-btn" onclick="checkVideoQuiz()">EXECUTE VIDEO VALIDATION</button>
+                    <p id="video-quiz-result" class="result-feedback"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Reading Text -->
+        <section id="reading" class="cyber-card">
+            <h2><i class="fas fa-book"></i> 03 // THE UNIVERSAL TRANSLATORS</h2>
+            
+            <div class="terminal-text" style="margin-bottom: 30px;">
+                <p>Imagine communicating with someone who only speaks in beeps. That is how hardware operates. The CPU comprehends only machine code—a binary system of 1s and 0s. Writing software directly in binary is impossible for modern applications.</p>
+                <p>To solve this, scientists developed high-level programming languages (like Python, Java). These act as translators using an English-like syntax. Modern software relies on frameworks and APIs that connect global systems.</p>
+                <p>Because the CPU cannot read Python directly, we use compilers and interpreters. A compiler scans the entire code and translates it all at once before the program runs. An interpreter translates and executes it line-by-line. Engineers choose the language based on efficiency, security, or maintenance needs.</p>
+            </div>
+
+            <div class="assignment-box">
+                <h3>[ TASK C: LOGICAL DECRYPTION (TRUE / FALSE / NOT GIVEN) ]</h3>
+                <div class="quiz-container" id="reading-quiz">
+                    
+                    <div class="question-block">
+                        <p>1. The CPU understands English-like syntax natively without translation.</p>
+                        <label><input type="radio" name="read_q1" value="true"> True</label>
+                        <label><input type="radio" name="read_q1" value="false"> False</label>
+                        <label><input type="radio" name="read_q1" value="ng"> Not Given</label>
+                    </div>
+                    
+                    <div class="question-block">
+                        <p>2. Machine code consists exclusively of 1s and 0s.</p>
+                        <label><input type="radio" name="read_q2" value="true"> True</label>
+                        <label><input type="radio" name="read_q2" value="false"> False</label>
+                        <label><input type="radio" name="read_q2" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>3. Python was invented before the Java programming language.</p>
+                        <label><input type="radio" name="read_q3" value="true"> True</label>
+                        <label><input type="radio" name="read_q3" value="false"> False</label>
+                        <label><input type="radio" name="read_q3" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>4. An interpreter translates code line-by-line while running.</p>
+                        <label><input type="radio" name="read_q4" value="true"> True</label>
+                        <label><input type="radio" name="read_q4" value="false"> False</label>
+                        <label><input type="radio" name="read_q4" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>5. Writing modern software directly in binary is highly recommended for security.</p>
+                        <label><input type="radio" name="read_q5" value="true"> True</label>
+                        <label><input type="radio" name="read_q5" value="false"> False</label>
+                        <label><input type="radio" name="read_q5" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>6. Compilers and interpreters perform identical roles and operate in the exact same manner.</p>
+                        <label><input type="radio" name="read_q6" value="true"> True</label>
+                        <label><input type="radio" name="read_q6" value="false"> False</label>
+                        <label><input type="radio" name="read_q6" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>7. Compilers scan the entire code sequence prior to execution.</p>
+                        <label><input type="radio" name="read_q7" value="true"> True</label>
+                        <label><input type="radio" name="read_q7" value="false"> False</label>
+                        <label><input type="radio" name="read_q7" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>8. Frameworks are heavily utilized to avoid writing repetitive code.</p>
+                        <label><input type="radio" name="read_q8" value="true"> True</label>
+                        <label><input type="radio" name="read_q8" value="false"> False</label>
+                        <label><input type="radio" name="read_q8" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>9. The text definitively states how many programming languages exist today.</p>
+                        <label><input type="radio" name="read_q9" value="true"> True</label>
+                        <label><input type="radio" name="read_q9" value="false"> False</label>
+                        <label><input type="radio" name="read_q9" value="ng"> Not Given</label>
+                    </div>
+
+                    <div class="question-block">
+                        <p>10. Engineers select programming languages primarily based on the application's visual layout.</p>
+                        <label><input type="radio" name="read_q10" value="true"> True</label>
+                        <label><input type="radio" name="read_q10" value="false"> False</label>
+                        <label><input type="radio" name="read_q10" value="ng"> Not Given</label>
+                    </div>
+
+                    <button class="cyber-btn" onclick="checkReadingQuiz()">ANALYZE TEXT FEEDBACK</button>
+                    <p id="reading-quiz-result" class="result-feedback"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Synthesis / Cloze Text -->
+        <section id="synthesis" class="cyber-card">
+            <h2><i class="fas fa-brain"></i> 04 // LINGUISTIC SYNTHESIS</h2>
+            <p>Reconstruct the corrupted data logs. Populate the missing terminologies by determining the precise contextual fit from the lexicon. Input the exact terms.</p>
+            
+            <div class="assignment-box data-recovery">
+                <h3>[ TASK D: CORRUPT LOG RECOVERY (SYSTEM_ARCH.txt) ]</h3>
+                <p class="cloze-text">
+                    When engineering a modern enterprise web application, the architecture is typically bifurcated into two primary domains. First is the <input type="text" id="c_gap1" class="cyber-input" placeholder="[ 1 ]">, which is exclusively responsible for rendering the client-facing user interface and mapping aesthetic interactions. The counter-component is the <input type="text" id="c_gap2" class="cyber-input" placeholder="[ 2 ]">, a secure, clandestine environment orchestrating the business logic. To enable synchronous communication and data transmission between these distinct tiers, architects establish a rigorous <input type="text" id="c_gap3" class="cyber-input" placeholder="[ 3 ]"> protocol.
+                    <br><br>
+                    Data persistence—the preservation of volatile state logic—is achieved by interfacing with a relational or non-relational <input type="text" id="c_gap4" class="cyber-input" placeholder="[ 4 ]">. Before pushing code to production, software engineers must exhaustively <input type="text" id="c_gap5" class="cyber-input" placeholder="[ 5 ]"> their scripts, hunting down elusive logical anomalies. Processing heavy datasets efficiently relies entirely on establishing a highly optimized mathematical <input type="text" id="c_gap6" class="cyber-input" placeholder="[ 6 ]">. 
+                    <br><br>
+                    Furthermore, every given programming language dictates a proprietary <input type="text" id="c_gap7" class="cyber-input" placeholder="[ 7 ]">; a mere omitted semicolon will paralyze the compiler. During runtime, the system dynamically allocates memory blocks for every initialized <input type="text" id="c_gap8" class="cyber-input" placeholder="[ 8 ]"> to temporarily warehouse states. To transition source code into an executable entity, standard lower-level languages mandate the developer to <input type="text" id="c_gap9" class="cyber-input" placeholder="[ 9 ]"> the entire script payload. To bypass the redundancy of writing boilerplate implementations from scratch, development syndicates frequently leverage a comprehensive pre-built <input type="text" id="c_gap10" class="cyber-input" placeholder="[ 10 ]">, ensuring rapid, scalable deployment.
+                </p>
+
+                <button class="cyber-btn" onclick="checkSynthesisQuiz()">INITIALIZE RESTORATION</button>
+                <p id="synthesis-quiz-result" class="result-feedback"></p>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Final Task -->
+        <section id="final" class="cyber-card terminal-board">
+            <h2><i class="fas fa-exclamation-triangle"></i> 05 // FINAL DIRECTIVE</h2>
+            <div class="terminal-text">
+                <p>> STATUS: INDIVIDUAL ASSESSMENTS COMPLETED</p>
+                <p>> AWAITING EXTERNAL COMMAND...</p>
+                <p class="blink">> PLEASE LOOK AT THE PHYSICAL BOARD FOR YOUR INSTRUCTOR'S FINAL COMMUNICATION DIRECTIVE.</p>
+                <p>> END OF LINE_</p>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>SYSTEM TIMESTAMP: 2026.04.20 | ENCRYPTION: LEVEL C1</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
